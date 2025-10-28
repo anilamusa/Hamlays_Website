@@ -1,0 +1,62 @@
+header{
+    background-color: darkred;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+}
+header img{
+    width: 150px;
+    border-radius: 10px;
+}
+.navbar{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+}
+.navbar a{
+    color: aliceblue;
+    text-decoration: none;
+    padding: 8px;
+    font-size: 25px;
+}
+.navbar a:hover{
+    color: black;
+    font-weight: bold;
+}
+button{
+    background-color: red;
+    padding: 7px;
+    color: aliceblue;
+    border-radius: 7px;
+}
+button:hover{
+    padding: 13px;
+    background-color: rgb(168, 120,120);
+    cursor: pointer;
+}
+img{
+    width: 400px;
+    
+}
+section{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+ justify-content: center;
+ align-items: baseline;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: baseline;
+    padding: 20px;
+    border: 2px solid gray;
+    border-radius: 20px;
+}
+h1{
+    text-align: center;
+}
